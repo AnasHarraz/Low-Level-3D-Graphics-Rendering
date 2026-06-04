@@ -1,0 +1,8 @@
+.vs/
+*.suo
+*.user
+*.ipch
+Debug/
+Release/
+x64/
+*.db
